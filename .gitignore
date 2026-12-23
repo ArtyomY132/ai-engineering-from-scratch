@@ -161,3 +161,8 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
